@@ -1,29 +1,32 @@
 {
-  "updated_at": "2026-12-06T23:52:47.358845+00:00",
+  "updated_at": "2026-12-07T08:21:26.112359+00:00",
   "profile_update_interval_hours": 4,
   "repository": "netforeveryone/vpn",
   "countries": {
     "cn": {
       "count": 80,
       "protocols": {
-        "vless": 80
+        "vless": 79,
+        "trojan": 1
       },
       "vantage": "heuristic"
     },
     "ru": {
       "count": 80,
       "protocols": {
-        "vless": 80
+        "vless": 79,
+        "trojan": 1
       },
       "vantage": "heuristic"
     },
     "ir": {
       "count": 80,
       "protocols": {
-        "vless": 80
+        "vless": 79,
+        "trojan": 1
       },
       "vantage": "heuristic"
     }
   },
-  "all_count": 93
+  "all_count": 91
 }
