@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T05:22:26.487207+00:00",
+  "updated_at": "2026-12-16T03:55:30.704722+00:00",
   "profile_update_interval_hours": 4,
   "repository": "netforeveryone/vpn",
   "countries": {
@@ -25,5 +25,5 @@
       "vantage": "heuristic"
     }
   },
-  "all_count": 97
+  "all_count": 98
 }
